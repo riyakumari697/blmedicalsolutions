@@ -1,0 +1,20 @@
+var PRODUCTS=[
+{id:'ct',ph:'CT',name:'CT Scan',cat:'Diagnostic imaging',desc:'Computed tomography systems for hospitals and diagnostic centres.'},
+{id:'xray',ph:'XR',name:'X-Ray Machine',cat:'Diagnostic imaging',desc:'Fixed and portable X-ray systems.'},
+{id:'usg',ph:'US',name:'Ultrasound Machine',cat:'Diagnostic imaging',desc:'General imaging and OB/GYN ultrasound, including colour Doppler.'},
+{id:'carm1',img:'c-arm-1.jpeg',name:'Kiran C-Arm System',cat:'Diagnostic imaging',desc:'Mobile C-arm with a flat monitor trolley for orthopaedic and surgical imaging.'},
+{id:'carm2',img:'c-arm-2.jpeg',name:'High Frequency C-Arm',cat:'Diagnostic imaging',desc:'Mobile C-arm with a twin-screen display.'},
+{id:'otc4',img:'ot-light-ceiling.jpeg',name:'Ceiling OT Light, 4 Dome',cat:'OT lights',desc:'Ceiling-mounted LED surgical light with a long arm.'},
+{id:'otarm',img:'ot-light-arm.jpeg',name:'Ceiling OT Light with Arm',cat:'OT lights',desc:'Four-reflector LED light on a ceiling arm with control panel.'},
+{id:'lumixlite',img:'lumix-lite.jpeg',name:'Lumix Lite',cat:'OT lights',desc:'Ceiling OT light with a four-dome head and wall-style control panel.'},
+{id:'lumixdome',img:'lumix-dome.jpeg',name:'Lumix Twin Dome',cat:'OT lights',desc:'Large and small LED domes on one ceiling mount.'},
+{id:'lumixs4',img:'lumix-s4-mobile.jpeg',name:'Lumix S-4 Mobile Light',cat:'OT lights',desc:'Movable four-reflector OT light on a battery trolley.'},
+{id:'illumix',img:'illumix-brochure.jpeg',name:'Illumix Mobile Lights',cat:'OT lights',desc:'Illumix L-4, L-300 and S-1 mobile lights.'},
+{id:'warm1',img:'warmer-1.jpeg',name:'Radiant Warmer, Pedestal',cat:'Patient care',desc:'Infant radiant warmer with digital control and IV pole.'},
+{id:'warm2',img:'warmer-2.jpeg',name:'Infant Radiant Warmer',cat:'Patient care',desc:'Open-care warmer with tray, monitor shelf and IV stand.'},
+{id:'ecgleads',img:'ecg-leads.jpeg',name:'ECG Lead Wires',cat:'Accessories and protection',desc:'Limb clips and chest electrodes with a 15-pin cable.'},
+{id:'ecgcable',img:'ecg-cable.jpeg',name:'10-Lead ECG Cable',cat:'Accessories and protection',desc:'Patient cable for ECG machines.'},
+{id:'bp',img:'bp-cuffs.jpeg',name:'BP Cuffs, All Sizes',cat:'Accessories and protection',desc:'Neonate, infant, child, adult and large adult cuffs.'},
+{id:'apO',img:'apron-orange.jpeg',name:'Lead Apron, Orange',cat:'Accessories and protection',desc:'Radiation protection apron for X-ray and C-arm staff.'},
+{id:'apB',img:'apron-blue.jpeg',name:'Lead Apron, Blue',cat:'Accessories and protection',desc:'Full-length lead apron with side pockets.'}
+];
